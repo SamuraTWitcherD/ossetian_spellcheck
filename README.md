@@ -1,0 +1,1 @@
+# ossetian_spellcheck
