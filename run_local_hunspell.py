@@ -160,7 +160,7 @@ def main():
 
         # Позиции ошибок, найденных чекером (для колонок-результатов)
         err_positions = ", ".join(str(b["pos"]) for b in bad) or "-"
-        detail = "; ".join(f"#{b['pos']}«{b['word']}»→«{b['fix']}»" for b in bad) or "ошибок не найдено"
+        detail = "; ".join(f" | {b['pos']}«{b['word']}»→«{b['fix']}»" for b in bad) or "ошибок не найдено"
 
         results.append({
             "word":                   word,
